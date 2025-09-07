@@ -1,0 +1,5 @@
+train: C:\Users\shiva\OneDrive\Desktop\solanki\WatermarkDataset\SplitData/train/images
+val: C:\Users\shiva\OneDrive\Desktop\solanki\WatermarkDataset\SplitData/val/images
+
+nc: 1
+names: ['watermark']
